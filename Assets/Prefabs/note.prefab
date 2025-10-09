@@ -38,7 +38,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -600, y: -150}
-  m_SizeDelta: {x: 33, y: 100}
+  m_SizeDelta: {x: 66, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &6798583096629203708
 CanvasRenderer:
@@ -135,7 +135,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5, y: 86}
+  m_Size: {x: 10, y: 194}
   m_EdgeRadius: 0
 --- !u!50 &7302096599009863659
 Rigidbody2D:
